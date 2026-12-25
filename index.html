@@ -15,10 +15,10 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/rubik-he.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/fredoka-he.woff2" crossorigin>
 <style>
-@font-face{font-family:Rubik;font-weight:400 700;font-display:swap;src:url(assets/fonts/rubik-he.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
-@font-face{font-family:Rubik;font-weight:400 700;font-display:swap;src:url(assets/fonts/rubik-la.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Fredoka;font-weight:300 700;font-display:swap;src:url(assets/fonts/fredoka-he.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Fredoka;font-weight:300 700;font-display:swap;src:url(assets/fonts/fredoka-la.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 /* one palette for the whole game: warm paper, lively colours, honey orange for the main action (see art/README.md) */
 :root{color-scheme:light;
 --bg:#f8f2e8;--sky:#9ad7f3;--moon-d:#fff3c9;
@@ -26,7 +26,7 @@
 --ink:#2c3f35;--soft:#5b6a5e;--mute:#76796a;--title:#2c3f35;--moon:#c4560f;
 --wood:#5b3114;--onwood:#fff3dc;--acc:#ff9632;--acc2:#ffc98f;--accink:#fff;--acc-d:#d96a10;--accs:#fff1df;
 --paper:#fffdf9;--pink2:#efe7da;--pink2d:#d9cdb9;--pink:#2c3f35;--pmute:#76796a;
---moss:#4fb260;--mint:#2f8a4b;--bad:#ee4b4b;--mk:#fff;--disp:Rubik,"Segoe UI",Arial,sans-serif;
+--moss:#4fb260;--mint:#2f8a4b;--bad:#ee4b4b;--mk:#fff;--disp:Fredoka,"Segoe UI",Arial,sans-serif;
 --frame:#fff;--frame-d:#e2d6c3;--tray:#fff;--shade:#7a5a3624;
 --amber:linear-gradient(#ff9c33,#f47d0f);--blue:linear-gradient(#6fa4ff,#4f86f2);--plate:#fff;
 --lift:0 3px 0 #e6dac7,0 8px 18px #7a5a361c;--press:0 2px 0 #e6dac7,0 4px 10px #7a5a3614;--alift:inset 0 2px 0 #ffd09a,0 5px 0 var(--acc-d),0 12px 22px #d96a1033;
@@ -34,7 +34,7 @@
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font:17px/1.45 Fredoka,"Segoe UI",Arial,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
 body.lock{overflow:hidden}
 button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none}
 :focus-visible{outline:3px solid var(--acc2);outline-offset:2px;border-radius:12px}
@@ -57,14 +57,14 @@ symbol{overflow:visible}
 /* home: the owl in use on a branch in a soft bright forest, and one sheet with everything to do */
 header{position:absolute;inset:0 0 auto;z-index:3;padding-top:max(12px,env(safe-area-inset-top,0px))}
 .bar{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-h1{position:relative;isolation:isolate;order:9;flex:0 0 100%;margin:2px 0 0;text-align:center;font:700 clamp(42px,12.6vw,54px)/1.1 var(--disp);color:var(--wood);white-space:nowrap}
-.hsc{display:inline-flex;align-items:center;gap:6px;margin-inline-end:auto;height:42px;font-size:17px;font-weight:700;color:var(--wood);font-variant-numeric:tabular-nums}
+h1{position:relative;isolation:isolate;order:9;flex:0 0 100%;margin:2px 0 0;text-align:center;font:600 clamp(42px,12.6vw,54px)/1.1 var(--disp);color:var(--wood);white-space:nowrap}
+.hsc{display:inline-flex;align-items:center;gap:6px;margin-inline-end:auto;height:42px;font-size:17px;font-weight:600;color:var(--wood);font-variant-numeric:tabular-nums}
 .hsc svg{width:28px;height:28px}
 .hb{width:44px;height:44px;padding:0;border-radius:15px;display:grid;place-items:center;flex:none}
 .hb svg.i{width:26px;height:26px;stroke-width:2.3}
-#install{width:auto;padding:0 16px;font-weight:700;gap:6px;display:flex;align-items:center}
+#install{width:auto;padding:0 16px;font-weight:600;gap:6px;display:flex;align-items:center}
 #install[hidden]{display:none}
-.wallet{display:flex;align-items:center;gap:5px;height:44px;padding:0 4px;position:relative;font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;flex:none}
+.wallet{display:flex;align-items:center;gap:5px;height:44px;padding:0 4px;position:relative;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums;flex:none}
 .wallet svg{width:29px;height:29px}
 .rdot,.dot{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--bad);box-shadow:0 0 0 2px var(--s1)}
 .rdot{top:-2px;right:-2px}
@@ -100,17 +100,17 @@ h1{position:relative;isolation:isolate;order:9;flex:0 0 100%;margin:2px 0 0;text
 .career::before{content:"";position:absolute;inset:-73.7% 0 0;background:url(assets/wood/sign.webp) 50%/100% 100% no-repeat;filter:drop-shadow(0 7px 7px #4a2c1440);pointer-events:none}
 .career:active{transform:rotate(-1.1deg) translateY(2px);transition-duration:.06s}
 @keyframes sway{0%{transform:rotate(1.7deg)}25%{transform:rotate(-1.2deg)}50%{transform:rotate(.7deg)}75%{transform:rotate(-.3deg)}}
-.career b{position:relative;font:700 clamp(27px,8vw,33px)/1.15 var(--disp);text-shadow:0 -1.5px 0 #5a3014}
+.career b{position:relative;font:600 clamp(27px,8vw,33px)/1.15 var(--disp);text-shadow:0 -1.5px 0 #5a3014}
 .career small{position:relative;font-size:16px;font-weight:500;color:#ffe3b8;text-shadow:0 -1px 0 #5a3014}
 .career .pbar{position:relative;height:4px;width:46%;justify-self:center;margin-top:7px;border-radius:4px;background:#4a260f8c;overflow:hidden}
 .career .pbar i{background:#ffd489;border-radius:4px}
 .hrow{display:flex;gap:10px}
-.tile{position:relative;flex:1;min-height:66px;padding:4px 12px;background:url(assets/wood/side1.webp) 50%/100% 100% no-repeat;filter:drop-shadow(0 5px 5px #4a2c1433);display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:17px;line-height:1.12}
+.tile{position:relative;flex:1;min-height:66px;padding:4px 12px;background:url(assets/wood/side1.webp) 50%/100% 100% no-repeat;filter:drop-shadow(0 5px 5px #4a2c1433);display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:17px;line-height:1.12}
 .tile.rnd{background-image:url(assets/wood/side2.webp)}.tile[hidden]+.tile{background-image:url(assets/wood/plank-l.webp)}
 .tile svg{width:36px;height:36px;flex:none;margin-block:-4px}
 .tile .dot{top:3px;inset-inline-start:4px;box-shadow:none}
 .hnav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:2px 0 0}
-.hnav button{position:relative;background:none;border:0;cursor:pointer;display:grid;justify-items:center;gap:2px;font-size:14.5px;font-weight:500;line-height:1.25;color:var(--ink);padding:3px 0;border-radius:18px;transition:transform .28s cubic-bezier(.3,2,.5,1)}
+.hnav button{position:relative;background:none;border:0;cursor:pointer;display:grid;justify-items:center;gap:2px;font-size:15.5px;font-weight:500;line-height:1.25;color:var(--ink);padding:3px 0;border-radius:18px;transition:transform .28s cubic-bezier(.3,2,.5,1)}
 .hnav button:active{transform:scale(.88);transition-duration:.05s}
 .hnav svg{width:50px;height:50px;filter:drop-shadow(0 3px 2px #7a5a3640)}
 .hnav .dot{top:1px;inset-inline-end:calc(50% - 29px);box-shadow:none}
@@ -134,10 +134,10 @@ h1{position:relative;isolation:isolate;order:9;flex:0 0 100%;margin:2px 0 0;text
 .game{width:100%;max-width:1100px;margin:0 auto;display:grid;gap:12px 40px;grid-template:"top" auto "." minmax(0,1fr) "board" auto "ctrl" auto "." minmax(0,1.5fr)/minmax(0,680px);justify-content:center}
 .top{grid-area:top;display:grid;gap:10px;align-content:start}
 .gbar{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;padding-inline:2px;align-items:center;gap:8px;text-align:center}
-.gt{font:700 24px/1.15 var(--disp);white-space:nowrap}
-.gt b{font-weight:700}
-.gsub{color:var(--mute);font-size:14px;line-height:1.25}
-.gsub .hot{color:var(--moon);font-weight:700}
+.gt{font:600 24px/1.15 var(--disp);white-space:nowrap}
+.gt b{font-weight:600}
+.gsub{color:var(--mute);font-size:15px;line-height:1.25}
+.gsub .hot{color:var(--moon);font-weight:600}
 .gst{justify-self:center;width:min(100%,360px);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;height:46px;padding:0 16px;background:#fff;border-radius:23px;box-shadow:var(--press);font-variant-numeric:tabular-nums}
 .hearts{display:flex;gap:2px}
 .hearts svg{width:25px;height:25px}
@@ -147,15 +147,16 @@ h1{position:relative;isolation:isolate;order:9;flex:0 0 100%;margin:2px 0 0;text
 .hbl,.hbr{transform-origin:50% 90%;animation:hbl 1s cubic-bezier(.4,0,.8,.6) forwards}.hbr{animation-name:hbr}
 @keyframes hbl{0%{transform:scale(1.25)}25%{transform:scale(1.25) rotate(-9deg)}100%{transform:translate(-8px,20px) rotate(-50deg);opacity:0}}
 @keyframes hbr{0%{transform:scale(1.25)}25%{transform:scale(1.25) rotate(9deg)}100%{transform:translate(8px,20px) rotate(50deg);opacity:0}}
-#score{font:700 23px/1 var(--disp);color:var(--moon);min-width:2.2em;text-align:center}
+#score{font:600 23px/1 var(--disp);color:var(--moon);min-width:2.2em;text-align:center}
 #score.bump{animation:bump .35s}
 @keyframes bump{50%{transform:scale(1.18)}}
 #time{justify-self:end;font-weight:500;color:var(--mute)}
-#combo{color:var(--moon);font-weight:500;font-size:14px;line-height:1;white-space:nowrap}
+#combo{color:var(--moon);font-weight:500;font-size:15px;line-height:1;white-space:nowrap}
 .gsc{display:flex;align-items:baseline;gap:8px}
 .rstrip{display:flex;justify-content:center;gap:clamp(8px,3vw,16px)}
-.rstrip div{display:flex;align-items:center;gap:6px;color:var(--soft);font-size:13px;line-height:1;white-space:nowrap}
+.rstrip div{display:flex;align-items:center;gap:5px;color:var(--soft);font-size:14px;letter-spacing:-.01em;line-height:1;white-space:nowrap}
 .rstrip svg{width:32px;height:32px;flex:none}
+@media(max-width:380px) and (max-aspect-ratio:1/1){.rstrip{gap:7px}.rstrip div{gap:4px}.rstrip svg{width:26px;height:26px}}
 
 .board-wrap{grid-area:board;place-self:center;position:relative;z-index:0;width:min(100%,680px,max(280px,calc(100svh - 232px)))}
 .frame{background:var(--frame);border-radius:26px;padding:clamp(8px,1.8vw,14px);box-shadow:0 6px 0 var(--frame-d),0 18px 34px var(--shade);position:relative;overflow:hidden}
@@ -205,12 +206,12 @@ h1{position:relative;isolation:isolate;order:9;flex:0 0 100%;margin:2px 0 0;text
 .c.i-blink2 .olid{animation:oblink .26s linear 0s 2}
 @keyframes oblink{0%,85%,100%{opacity:0}15%,75%{opacity:1}}
 .spk{position:fixed;left:0;top:0;z-index:11;pointer-events:none}.spk i{position:absolute;left:-8px;top:-8px;width:16px;height:16px;background:#fff;clip-path:polygon(50% 0,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0 50%,37% 37%)}.spk i:nth-child(even){background:#ffe27a}
-.pts{position:fixed;left:0;top:0;z-index:12;pointer-events:none;font:700 25px/1 var(--disp);direction:ltr;color:var(--wood);-webkit-text-stroke:5px #fff;paint-order:stroke fill;will-change:transform}
+.pts{position:fixed;left:0;top:0;z-index:12;pointer-events:none;font:600 25px/1 var(--disp);direction:ltr;color:var(--wood);-webkit-text-stroke:5px #fff;paint-order:stroke fill;will-change:transform}
 .board-wrap.won .c svg.o{animation:hop .45s ease-in-out infinite alternate;animation-delay:var(--d,0ms)}
 @keyframes hop{to{transform:translateY(-12%) rotate(-5deg)}}
 #chapin{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);z-index:4;background:var(--paper);color:var(--pink);border-radius:22px;padding:14px 26px;text-align:center;box-shadow:0 16px 40px #5a3c1c2e;pointer-events:none;white-space:nowrap;animation:chap 2.6s ease-in-out forwards}
 #chapin small{display:block;color:#935012;font-weight:500}
-#chapin b{font:700 28px/1.1 var(--disp)}
+#chapin b{font:600 28px/1.1 var(--disp)}
 @keyframes chap{0%{opacity:0;transform:translate(-50%,-30%) scale(.9)}15%,80%{opacity:1;transform:translate(-50%,-50%)}100%{opacity:0;transform:translate(-50%,-60%)}}
 
 /* the owl in use sits behind the board and watches the game; only where there is empty room above the board */
@@ -234,7 +235,7 @@ body.hintmode .pal,body.lock .pal{opacity:0}
 .rb>svg.i{box-sizing:border-box;padding:16px;stroke-width:2.6;color:var(--wood)}
 /* the helpers stand on a shelf */
 .ctrl{position:relative}.ctrl::before{content:"";position:absolute;top:60px;left:50%;width:min(100%,290px);height:32px;transform:translateX(-50%);background:url(assets/wood/shelf.webp) 50%/100% 100% no-repeat;filter:drop-shadow(0 6px 6px #4a2c1430)}
-.badge{position:absolute;z-index:2;top:-7px;left:calc(50% + 20px);min-width:25px;height:25px;border-radius:13px;background:var(--wood);color:#fff;font-size:15px;font-weight:700;font-style:normal;display:grid;place-items:center;padding:0 7px;box-shadow:0 0 0 2.5px var(--bg)}
+.badge{position:absolute;z-index:2;top:-7px;left:calc(50% + 20px);min-width:25px;height:25px;border-radius:13px;background:var(--wood);color:#fff;font-size:15px;font-weight:600;font-style:normal;display:grid;place-items:center;padding:0 7px;box-shadow:0 0 0 2.5px var(--bg)}
 .badge.buy{background:var(--moon)}
 .badge.buy::before{content:"נוצות";display:none}
 @media(min-aspect-ratio:1/1){
@@ -265,16 +266,16 @@ body.hintmode .rgart{opacity:.26}
 #hxc{position:fixed;left:50%;top:max(12px,env(safe-area-inset-top,0px));transform:translateX(-50%);width:min(calc(100% - 24px),470px);background:var(--paper);color:var(--pink);border-radius:22px;padding:16px 18px;box-shadow:0 16px 40px #5a3c1c2e;z-index:18;animation:hxin .3s cubic-bezier(.3,1.4,.5,1)}
 @keyframes hxin{from{transform:translate(-50%,-30px);opacity:0}}
 #hxc p{margin:0 0 14px;font-size:17px;line-height:1.5}
-#hxc p b{font-weight:700;padding:0 5px;border-radius:6px;color:#26180c}
+#hxc p b{font-weight:600;padding:0 5px;border-radius:6px;color:#26180c}
 #hxc .row2{display:grid;grid-template-columns:1.6fr 1fr;gap:10px}
 #hxc .sec2{background-image:url(assets/wood/side1.webp)}
 #hxc .btn{padding-inline:8px;white-space:nowrap}
 @media(max-height:700px) and (max-aspect-ratio:1/1){#hxc{top:max(6px,env(safe-area-inset-top,0px));padding:10px 14px}#hxc p{margin-bottom:8px;font-size:16px;line-height:1.45}#hxc .btn{min-height:46px}}
 
 /* buttons used on cards and panels */
-.btn{position:relative;min-height:58px;width:100%;display:grid;place-items:center;font-size:19px;font-weight:700;padding:4px 18px}
-.big{position:relative;display:block;width:min(100%,320px);margin:18px auto 0;min-height:68px;font:700 26px/1.2 var(--disp)}
-.sbtn{display:block;width:min(100%,320px);margin:22px auto 0;min-height:58px;font:700 18px Rubik,sans-serif}
+.btn{position:relative;min-height:58px;width:100%;display:grid;place-items:center;font-size:19px;font-weight:600;padding:4px 18px}
+.big{position:relative;display:block;width:min(100%,320px);margin:18px auto 0;min-height:68px;font:600 26px/1.2 var(--disp)}
+.sbtn{display:block;width:min(100%,320px);margin:22px auto 0;min-height:58px;font:600 18px var(--disp)}
 .card .btn+.btn{margin-top:10px}
 .links{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;margin-top:16px}
 .links button,.lnk,.flink{background:none;border:0;min-height:44px;padding:0 16px;border-radius:14px;cursor:pointer}
@@ -286,7 +287,7 @@ body.hintmode .rgart{opacity:.26}
 .danger{color:#a5262b}
 .danger.arm{background:#a5262b;color:#fff}
 
-#toast{position:fixed;left:50%;bottom:max(22px,env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--paper);color:var(--pink);padding:12px 20px;border-radius:18px;font-weight:500;box-shadow:0 10px 30px #5a3c1c2e;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:40;width:max-content;max-width:calc(100% - 32px);text-align:center}
+#toast{text-wrap:balance;position:fixed;left:50%;bottom:max(22px,env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--paper);color:var(--pink);padding:12px 20px;border-radius:18px;font-weight:500;box-shadow:0 10px 30px #5a3c1c2e;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:40;width:max-content;max-width:calc(100% - 32px);text-align:center}
 body[data-v=game]:not(.lock) #toast{bottom:auto;top:max(8px,env(safe-area-inset-top,0px));transform:translate(-50%,-30px)}
 body[data-v=game]:not(.lock) #toast.on{transform:translate(-50%,0)}
 body.hintmode #toast{opacity:0!important}
@@ -302,24 +303,24 @@ body.hintmode #toast{opacity:0!important}
 .cowl{position:absolute;z-index:-2;left:50%;bottom:calc(100% - 30px);width:112px;height:112px;margin-left:-56px;overflow:visible;pointer-events:none}
 .card:has(.cowl){position:relative;box-shadow:none}.card:has(.cowl)::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--paper);box-shadow:0 24px 60px #1c3a3259}.card:has(.cowl){background:none;isolation:isolate}
 @media(max-height:560px){.cowl{display:none}}
-.card h2{font:700 28px/1.15 var(--disp);margin:0 0 12px;text-align:center}
+.card h2{font:600 28px/1.15 var(--disp);margin:0 0 12px;text-align:center}
 .card .btn{margin-top:14px}
 @media(max-height:480px){#set .card{width:min(100%,680px);display:grid;grid-template-columns:1.15fr 1fr;grid-auto-flow:column;grid-template-rows:auto repeat(4,auto);column-gap:28px;padding:16px 24px}#set h2{grid-column:1/3;margin-bottom:4px}#set .opt{grid-column:1}#set .lnk,#set .btn{grid-column:2;margin:2px 0}#set .ver{display:none}}
 .opt{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 2px;border-bottom:1px solid var(--line);min-height:58px;cursor:pointer;font-weight:500}
-.opt small{display:block;color:var(--pmute);font-size:14px;font-weight:400}
+.opt small{display:block;color:var(--pmute);font-size:15px;font-weight:400}
 .opt input[type=checkbox]{appearance:none;-webkit-appearance:none;width:60px;height:36px;border-radius:32px;background:#dccfb8;box-shadow:inset 0 3px 0 #0000001f,0 0 0 2px #c8ae86;position:relative;cursor:pointer;flex:none;margin:0;transition:background .18s}
 .opt input[type=checkbox]::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:29px;height:29px;border-radius:50%;background:linear-gradient(#fff,#f3e7d2);box-shadow:inset 0 -2px 0 #e3d3b6,0 2px 3px #0004;transition:inset-inline-start .18s}
 .opt input:checked{background:#3fbf78;box-shadow:inset 0 3px 0 #0000001f,0 0 0 2px #1d8a52}
 .opt input:checked::after{inset-inline-start:28px}
 .seg{display:flex;background:var(--pink2);border-radius:18px;padding:5px;flex:none}
 .seg button{border:0;background:none;border-radius:13px;padding:8px 4px;cursor:pointer;color:var(--pink);min-height:46px;flex:1}
-.seg button[aria-pressed=true]{background:#fff;color:var(--wood);box-shadow:0 2px 6px #4a2c1426;font-weight:700}
+.seg button[aria-pressed=true]{background:#fff;color:var(--wood);box-shadow:0 2px 6px #4a2c1426;font-weight:600}
 .lbl{margin:14px 0 6px;font-weight:500;color:var(--pmute)}
 .ask{text-align:center}
 .ask p{margin:0 0 18px;color:var(--soft)}
 .ask .row2{display:grid;gap:12px}
 .ask .btn{margin:0}
-.ver{margin:12px 0 0;text-align:center;font-size:13px;color:var(--pmute)}
+.ver{margin:12px 0 0;text-align:center;font-size:15px;color:var(--pmute)}
 .nwv{margin:-6px 0 12px;color:var(--pmute);text-align:center}
 .nwl{margin:0 0 6px;padding-inline-start:20px;line-height:1.55}
 .nwl li{margin-bottom:6px}
@@ -341,7 +342,7 @@ body.hintmode #toast{opacity:0!important}
 .win{background:radial-gradient(circle at 50% 34%,#2f7a4ef2,#143a2bf5 46%,#0b2219fa);padding:max(14px,env(safe-area-inset-top,0px)) 16px max(14px,env(safe-area-inset-bottom,0px))}
 .wbox{position:relative;width:min(100%,400px);text-align:center;color:#fff}
 /* festive titles: plain warm letters on the dark green */
-.holo-t,.win .dk{position:relative;z-index:1;display:inline-block;font:700 clamp(50px,15vw,68px)/1.05 var(--disp);margin:0;color:#ffe2a8;animation:tin .6s cubic-bezier(.3,1.7,.5,1) .25s backwards}
+.holo-t,.win .dk{position:relative;z-index:1;display:inline-block;font:600 clamp(50px,15vw,68px)/1.05 var(--disp);margin:0;color:#ffe2a8;animation:tin .6s cubic-bezier(.3,1.7,.5,1) .25s backwards}
 .win .dk{font-size:clamp(32px,9.6vw,42px)}
 @keyframes tin{from{transform:scale(.3) rotate(-8deg);opacity:0}}
 #wl{font-size:17px;margin:2px 0 0;color:#bfe3cb}
@@ -367,9 +368,9 @@ body.hintmode #toast{opacity:0!important}
 .stars svg:nth-child(2){width:74px;height:74px;margin-bottom:6px}
 .stars svg.on{animation:star .5s cubic-bezier(.3,1.8,.5,1)}
 @keyframes star{from{transform:scale(0) rotate(-60deg)}}
-#wp{font:500 18px/1.4 Rubik,sans-serif;margin:4px auto 0;max-width:19em;color:#ffe9a8;text-wrap:balance}
+#wp{font:500 18px/1.4 var(--disp);margin:4px auto 0;max-width:19em;color:#ffe9a8;text-wrap:balance}
 .rew{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px 20px;margin-top:14px}
-.pill{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:21px;font-variant-numeric:tabular-nums;color:#fff}
+.pill{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:21px;font-variant-numeric:tabular-nums;color:#fff}
 .pill svg{width:30px;height:30px}
 .pill.lucky,.pill.chest{color:#ffe9a8;font-size:16px;font-weight:500;background:#ffffff1f;border-radius:99px;padding:4px 16px 4px 14px;box-shadow:inset 0 0 0 1px #ffffff24}
 .wbox .pbar{background:#ffffff2e}
@@ -400,9 +401,9 @@ body.hintmode #toast{opacity:0!important}
 .hcard.tilt{transition:none}
 .hin{position:absolute;inset:7px;border-radius:14px;background:radial-gradient(circle at 50% 40%,#fffaf0 0,var(--ti) 74%);box-shadow:inset 0 2px 6px #00000033;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 4px 9%;text-align:center;overflow:hidden}
 .hin svg{position:absolute;top:2%;left:0;width:100%;height:82%}
-.hin b{position:relative;font:700 clamp(16px,4.6vw,20px)/1.1 var(--disp)}
-.hcard .cnt{position:absolute;top:12px;inset-inline-end:12px;z-index:2;background:var(--pink);color:#fff;border-radius:9px;font-size:13px;font-weight:700;padding:1px 7px;font-style:normal}
-.hcard .sel{position:absolute;bottom:-10px;left:50%;transform:translateX(-50%);z-index:2;background:var(--amber);color:var(--accink);border-radius:999px;font-size:13px;font-weight:700;padding:3px 12px;font-style:normal;white-space:nowrap;box-shadow:0 3px 8px #0005}
+.hin b{position:relative;font:600 clamp(16px,4.6vw,20px)/1.1 var(--disp)}
+.hcard .cnt{position:absolute;top:12px;inset-inline-end:12px;z-index:2;background:var(--pink);color:#fff;border-radius:9px;font-size:15px;font-weight:600;padding:1px 7px;font-style:normal}
+.hcard .sel{position:absolute;bottom:-10px;left:50%;transform:translateX(-50%);z-index:2;background:var(--amber);color:var(--accink);border-radius:999px;font-size:15px;font-weight:600;padding:3px 12px;font-style:normal;white-space:nowrap;box-shadow:0 3px 8px #0005}
 .holo{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 38%,#fff 50%,transparent 62%);background-size:300% 300%;background-position:var(--hx,0%) var(--hy,0%);opacity:0;mix-blend-mode:soft-light}
 .t-c{--tb:linear-gradient(150deg,#d9c29a,#a5835a);--ti:#ecdcbc}
 .t-r{--tb:linear-gradient(150deg,#a9cbd8,#4d7f9c);--ti:#d3e4e6}
@@ -420,7 +421,7 @@ body.hintmode #toast{opacity:0!important}
 #zoom .rays{inset:auto;left:50%;top:0;width:150%;aspect-ratio:1;margin-left:-75%;transform:translateY(-14%)}#zcard{position:relative;animation:rev .7s cubic-bezier(.2,1.2,.4,1) backwards}#zn{position:relative}
 .zbox p{margin:18px 0 0;color:#cfe6d6}
 @media(min-aspect-ratio:1/1) and (max-height:480px){#zoom .zbox{width:min(100%,560px);display:grid;grid-template:1fr auto 1fr/auto 1fr;column-gap:36px;justify-items:center}#zoom .links{align-self:start}#zoom .hcard{width:min(240px,56svh)}#zcard{grid-area:1/1/4/2;align-self:center}#zn{align-self:end}#zuse{margin:16px 0 0}#zoom .links{margin-top:6px}#zrays{display:none}}
-.dk{font:700 clamp(30px,9vw,40px)/1.1 var(--disp);margin:0 0 6px;color:var(--title)}
+.dk{font:600 clamp(30px,9vw,40px)/1.1 var(--disp);margin:0 0 6px;color:var(--title)}
 .dstage{position:relative;display:grid;place-items:center;min-height:min(96vw,400px,52svh)}
 .rays{position:absolute;inset:4%;border-radius:50%;background:radial-gradient(circle,var(--ray,#ffe9b880),transparent 66%)}
 .rt-c{--ray:#ecdcbc80}.rt-r{--ray:#8cc8e8a6}.rt-e{--ray:#ff8ba6a6}.rt-l{--ray:#ffd05cd9}
@@ -434,7 +435,7 @@ body.hintmode #toast{opacity:0!important}
 #dcard{position:absolute;inset:0;display:grid;place-items:center}
 #dcard .hcard{animation:rev 1s cubic-bezier(.2,1.3,.4,1) backwards}
 @keyframes rev{0%{transform:perspective(800px) rotateY(220deg) scale(.3);opacity:0}45%{opacity:1}100%{transform:none}}
-.tierpop{display:inline-block;margin-top:12px;padding:3px 16px;border-radius:999px;font-weight:700;color:var(--pink);animation:tin .5s cubic-bezier(.3,1.7,.5,1) .5s backwards}
+.tierpop{display:inline-block;margin-top:12px;padding:3px 16px;border-radius:999px;font-weight:600;color:var(--pink);animation:tin .5s cubic-bezier(.3,1.7,.5,1) .5s backwards}
 .tp-c{background:#ecdcbc}.tp-r{background:#a9cbd8}.tp-e{background:#eeb0b6}.tp-l{background:#ffd873}
 
 /* full-screen views share the blurred forest */
@@ -442,7 +443,7 @@ body.hintmode #toast{opacity:0!important}
 .view>*{animation:vin .32s cubic-bezier(.2,.8,.3,1)}.view{animation:fade .16s}
 @keyframes vin{from{opacity:0;transform:translateY(22px)}}
 .vh{display:flex;align-items:center;gap:12px;padding-top:max(10px,env(safe-area-inset-top,0px));padding-bottom:10px;position:relative;z-index:1;background:var(--bg);box-shadow:0 1px 0 var(--line)}
-.vh h2{flex:1;margin:0;font:700 25px/1.1 var(--disp)}
+.vh h2{flex:1;margin:0;font:600 25px/1.1 var(--disp)}
 .vh>b{font-variant-numeric:tabular-nums;color:var(--moon);display:flex;align-items:center;gap:5px}
 .vh>b svg{width:24px;height:24px}
 .vs{flex:1;overflow-y:auto;overscroll-behavior:contain}
@@ -451,14 +452,14 @@ body.hintmode #toast{opacity:0!important}
 .grid .hin{inset:5px}
 .grid .hcard{width:calc((100% - 24px)/3);max-width:170px}
 .grid .hcard.t-l{width:min(52%,230px);max-width:none}
-.tierh{flex:0 0 100%;justify-content:center;margin:8px 0 -6px;font:700 20px/1.2 var(--disp);color:var(--moon);display:flex;align-items:baseline;gap:8px}
-.tierh small{color:var(--mute);font:500 15px Rubik,sans-serif}
+.tierh{flex:0 0 100%;justify-content:center;margin:8px 0 -6px;font:600 20px/1.2 var(--disp);color:var(--moon);display:flex;align-items:baseline;gap:8px}
+.tierh small{color:var(--mute);font:500 15px var(--disp)}
 
 #proad{position:relative}
 #pathv .vs{background:#a5d96e}
 #pline{position:absolute;inset:0;width:100%;height:100%}
 /* levels are slices of a trunk: pale for solved, a larger one for the level to play, mossy when closed, red for the chapter challenge */
-.node{position:absolute;transform:translate(-50%,-50%);width:70px;height:70px;border:0;font:700 25px var(--disp);display:grid;place-items:center;cursor:pointer;background:url(assets/wood/slab.webp) 50%/100% 100% no-repeat;color:var(--wood);filter:drop-shadow(0 6px 4px #1f4a1a47);padding:0;transition:transform .28s cubic-bezier(.3,2,.5,1)}
+.node{position:absolute;transform:translate(-50%,-50%);width:70px;height:70px;border:0;font:600 25px var(--disp);display:grid;place-items:center;cursor:pointer;background:url(assets/wood/slab.webp) 50%/100% 100% no-repeat;color:var(--wood);filter:drop-shadow(0 6px 4px #1f4a1a47);padding:0;transition:transform .28s cubic-bezier(.3,2,.5,1)}
 .node:not(.lock):active{transform:translate(-50%,-42%) scale(.96);transition-duration:.05s}
 .node.boss{background-image:url(assets/wood/slab-x.webp);color:#fff3dc}
 .node.cur{width:96px;height:96px;font-size:36px}
@@ -470,20 +471,20 @@ body.hintmode #toast{opacity:0!important}
 .node .st svg{width:21px;height:21px;margin-inline:-1px;filter:drop-shadow(0 2px 1px #5a3c1c2e)}
 .node .av{position:absolute;bottom:4px;width:84px;height:84px;animation:bob 1s ease-in-out infinite alternate}
 @keyframes bob{to{transform:translateY(-6px)}}
-.chap{position:absolute;left:50%;transform:translate(-50%,-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='60'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .22' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .12 0 0 0 0 .05 0 0 0 0 .02 0 0 0 1.5 -.55'/%3E%3C/filter%3E%3Crect width='300' height='60' filter='url(%23w)'/%3E%3C/svg%3E"),linear-gradient(#9a663c,#7a4b2b);color:#fff0d0;padding:8px 20px;border-radius:13px;white-space:nowrap;font:700 19px/1.2 var(--disp);text-shadow:0 1px 2px #5a3c1c2e;box-shadow:inset 0 1px 0 #ffd9a366,0 4px 0 #3d2212,0 10px 14px #5a3c1c2e}
+.chap{position:absolute;left:50%;transform:translate(-50%,-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='60'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .22' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .12 0 0 0 0 .05 0 0 0 0 .02 0 0 0 1.5 -.55'/%3E%3C/filter%3E%3Crect width='300' height='60' filter='url(%23w)'/%3E%3C/svg%3E"),linear-gradient(#9a663c,#7a4b2b);color:#fff0d0;padding:8px 20px;border-radius:13px;white-space:nowrap;font:600 19px/1.2 var(--disp);text-shadow:0 1px 2px #5a3c1c2e;box-shadow:inset 0 1px 0 #ffd9a366,0 4px 0 #3d2212,0 10px 14px #5a3c1c2e}
 .flow{animation:flow 2.6s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-64}}
 
 .rw{max-width:620px;margin:0 auto;padding-block:16px max(30px,env(safe-area-inset-bottom,0px));display:grid;gap:14px}
 .bal{display:flex;justify-content:space-around;padding:4px 0 2px}
-.bal div{text-align:center;display:grid;justify-items:center;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
+.bal div{text-align:center;display:grid;justify-items:center;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.2}
 .bal svg{width:40px;height:40px}
 .sec{background:var(--s1);border-radius:22px;padding:16px;box-shadow:0 2px 0 var(--line)}
-.sec h3{margin:0;font:700 21px/1.2 var(--disp);display:flex;justify-content:space-between;align-items:center;gap:8px}
-.sec h3 small{font:400 14px Rubik,sans-serif;color:var(--mute)}
+.sec h3{margin:0;font:600 21px/1.2 var(--disp);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sec h3 small{font:400 14px var(--disp);color:var(--mute)}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:12px}
-.cal div{background:var(--s1);border-radius:13px;padding:7px 1px;text-align:center;font-size:12px;line-height:1.2;min-height:84px;display:grid;align-content:space-between;justify-items:center;position:relative;color:var(--mute)}
-.cal div b{font-size:13px;color:var(--ink)}
+.cal div{background:var(--s1);border-radius:13px;padding:7px 1px;text-align:center;font-size:15px;line-height:1.2;min-height:84px;display:grid;align-content:space-between;justify-items:center;position:relative;color:var(--mute)}
+.cal div b{font-size:15px;color:var(--ink)}
 .cal svg{width:30px;height:30px}
 .cal .got>span{opacity:.6}.cal .got svg,.cal .got b{opacity:0}
 .cal .got::after{content:"";position:absolute;left:50%;top:54%;width:34px;height:34px;margin:-17px;border-radius:50%;background:var(--moss) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.8 3.8 7.4-8' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;box-shadow:0 2px 0 #2f8a45}
@@ -493,7 +494,7 @@ body.hintmode #toast{opacity:0!important}
 .q{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;line-height:1.3;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-weight:500}
 .q:last-child{border:0;padding-bottom:0}
 .q .pbar{height:7px;grid-column:2/4}
-.ab{border-radius:14px;background:#f3ead9;min-height:44px;min-width:84px;padding:0 12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ab{border-radius:14px;background:#f3ead9;min-height:44px;min-width:84px;padding:0 12px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ab svg{width:25px;height:25px}
 .way{display:grid;gap:4px;margin-top:8px}
 .sec .cprog{max-width:none;margin:0}
@@ -502,7 +503,7 @@ body.hintmode #toast{opacity:0!important}
 .sitem:last-child{border:0;padding-bottom:0}
 .sitem .ico{width:50px;height:50px;flex:none}
 .sitem span{flex:1;line-height:1.3;font-weight:500}
-.sitem small{display:block;color:var(--mute);font-size:14px;font-weight:400}
+.sitem small{display:block;color:var(--mute);font-size:15px;font-weight:400}
 .lgbox{width:min(100%,440px);text-align:center;color:#fff}
 .lgowl{display:block;width:min(44vw,190px,26svh);margin:0 auto 14px;overflow:visible;animation:up .7s cubic-bezier(.3,1.5,.5,1) .1s backwards}
 .lgbox .cal div{min-height:96px}
@@ -515,16 +516,16 @@ body.hintmode #toast{opacity:0!important}
 .rg{display:grid;gap:14px}
 .rg>div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:center;background:var(--s1);border-radius:22px;padding:14px;box-shadow:0 2px 0 var(--line)}
 .rg svg{width:92px;height:92px;border-radius:12px;box-shadow:0 0 0 2px var(--line)}
-.rg h3{margin:0 0 2px;font:700 21px/1.2 var(--disp);color:var(--moon)}
+.rg h3{margin:0 0 2px;font:600 21px/1.2 var(--disp);color:var(--moon)}
 .rg p{margin:0;line-height:1.45}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
-.how span{background:var(--s1);border-radius:18px;padding:12px 6px;font-size:14.5px;line-height:1.35;color:var(--mute);box-shadow:0 2px 0 var(--line)}
+.how span{background:var(--s1);border-radius:18px;padding:12px 6px;font-size:15.5px;line-height:1.35;color:var(--mute);box-shadow:0 2px 0 var(--line)}
 .how b{display:block;color:var(--ink);font-size:16px}
 .tutbtn{width:min(100%,360px);margin:6px auto}
-footer{text-align:center;color:var(--mute);font-size:14px;padding-bottom:max(26px,env(safe-area-inset-bottom,0px))}
+footer{text-align:center;color:var(--mute);font-size:15px;padding-bottom:max(26px,env(safe-area-inset-bottom,0px))}
 .legal details{background:var(--s1);border-radius:18px;box-shadow:0 2px 0 var(--line)}
 .legal.in,.legal .in{width:100%;gap:10px}
-.legal summary{cursor:pointer;list-style:none;padding:14px 18px;min-height:56px;font:700 20px/1.2 var(--disp);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.legal summary{cursor:pointer;list-style:none;padding:14px 18px;min-height:56px;font:600 20px/1.2 var(--disp);display:flex;justify-content:space-between;align-items:center;gap:12px}
 .legal summary::-webkit-details-marker{display:none}
 .legal .lb{padding:0 18px 18px;font-size:15.5px;line-height:1.65;color:var(--soft)}
 .legal .lb h4{margin:14px 0 2px;font-size:16px;color:var(--moon)}
@@ -532,11 +533,11 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding-bottom:max(26p
 .legal .lb ul,.legal .lb ol{margin:4px 0 8px;padding-inline-start:20px}
 .legal .lb li{margin-bottom:4px}
 .legal a{color:var(--acc2)}
-.legal .upd,.lnote{color:var(--mute);font-size:14px}
+.legal .upd,.lnote{color:var(--mute);font-size:15px}
 .lnote{text-align:center;margin:8px 0 0}
 .abhead{display:flex;align-items:center;gap:14px}
 .abhead svg{width:84px;height:84px;flex:none}
-.abhead b{display:block;font:700 28px/1.1 var(--disp)}
+.abhead b{display:block;font:600 28px/1.1 var(--disp)}
 .abhead span,.abhead small{display:block;color:var(--mute)}
 .vr{padding:10px 0;border-top:1px solid var(--line)}.vr:first-child{border-top:0;padding-top:0}
 .vr small{color:var(--mute);margin-inline-start:8px}
@@ -660,16 +661,18 @@ if(window.DevShell)Object.defineProperty(navigator,'wakeLock',{configurable:true
       <div><svg id="r1" viewBox="0 0 96 96" aria-hidden="true"></svg><span><h3>שורה ועמודה</h3><p>בכל שורה ובכל עמודה יושב בדיוק ינשוף אחד.</p></span></div>
       <div><svg id="r3" viewBox="0 0 96 96" aria-hidden="true"></svg><span><h3>לא נוגעים</h3><p>ינשופים לא יושבים צמודים, גם לא באלכסון.</p></span></div>
     </div>
-    <div class="how"><span><b>הקשה</b>מסמנת ×</span><span><b>הקשה כפולה</b>מושיבה ינשוף</span><span><b>גרירה</b>מסמנת כמה ×</span></div>
+    <div class="how"><span><b>הקשה</b>מסמנת ×</span><span><b>הקשה כפולה</b>מושיבה ינשוף</span><span><b>גרירה</b>מסמנת כמה</span></div>
     <button class="btn tutbtn" id="h-tut">תרגול קצר</button>
     <div class="legal in">
       <details><summary>טעויות, רמזים ופרסים</summary><div class="lb"><ul>
         <li>כל לוח פתיר בהיגיון בלבד, בלי ניחושים.</li>
         <li>ינשוף במקום שגוי עולה לב ומבטל בונוס: קודם את בונוס בלי-טעויות, אחר כך את בונוס המהירות, ואז חצי מבונוס הסיום.</li>
+        <li><b>כוכבים:</b> שלושה על פתרון בלי טעויות, בלי עזרה ובזמן היעד של הלוח. שניים אם חרגת מהזמן, או אם הייתה טעות אחת או עזרה אחת. בכל מקרה אחר כוכב אחד. אפשר לשחק שוב ולשפר.</li>
         <li><b>מציאת ינשוף</b> מושיבה ינשוף במקומו. מקבלים עוד במתנה היומית, בכל תיבת יער שלישית, או בחנות ב-60 נוצות.</li>
         <li><b>סימון ×</b> מסביר ומסמן את הצעד ההגיוני הבא. מקבלים עוד במתנה היומית, בתיבת היער, בבונוס המשימות, או בחנות ב-25 נוצות.</li>
+        <li><b>חבילות ינשופים</b> מתמלאות לפי הכוכבים, וכל חבילה רביעית נדירה.</li>
         <li><b>נוצות</b> מרוויחים בכל שלב חדש, במשימות היומיות ובמתנות הכניסה.</li>
-        <li><b>אתגר הפרק:</b> משלב 20, בסוף כל פרק מחכה לוח קשה במיוחד עם 50 נוצות.</li>
+        <li><b>אתגר הפרק:</b> משלב 20, בסוף כל פרק מחכה לוח קשה במיוחד עם 25 נוצות.</li>
       </ul></div></details>
       <details><summary>להתקין כאפליקציה</summary><div class="lb"><ul>
         <li><b>אייפון:</b> פותחים בספארי, מקישים על כפתור השיתוף ובוחרים "הוספה למסך הבית".</li>
@@ -862,7 +865,7 @@ if(window.DevShell)Object.defineProperty(navigator,'wakeLock',{configurable:true
       <p>המשחק מבוסס על סוג קלאסי של חידת היגיון (פריסת כלים בשורות, בעמודות ובאזורים). חוקי החידה עצמם אינם בבעלות איש, והמשחק אינו קשור למשחקים אחרים מהסוג הזה.</p>
       <h4>רכיבי צד שלישי</h4>
       <ul>
-        <li>הגופן Rubik בשימוש לפי <a href="https://openfontlicense.org" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</li>
+        <li>הגופן Fredoka בשימוש לפי <a href="https://openfontlicense.org" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</li>
       </ul>
     </div></details>
 
@@ -993,9 +996,9 @@ function generate(n,seed,lo=1,hi=5,target=-1,K=4){
 
 const $=id=>document.getElementById(id);
 const KEY='owl-grove-dev-v1',VER=3;
-const APP_VER='2.3.0';
+const APP_VER='2.4.0';
 /* version history, newest first (kept in step with CHANGELOG.md, sw.js and package.json) */
-const CHANGES=[{"v":"2.3.0","d":"24.12.2026","items":["הינשוף של המשחק קם לתחייה: דמות תלת ממדית עם הבעות, שמלווה אתכם מעל הלוח","16 ינשופים חדשים, ולכל אחד משהו משלו: צעיף, משקפיים, כובע קש, פרח או כתר","כפתורי עץ: הכפתור הראשי תלוי על הענף של הינשוף, ומסך בית חי","יער חדש במפת המסע, בארבע עונות","הלוח מגיב לכל מהלך: הנקודות עפות לניקוד והאזור זוהר","הגופן והציורים הם חלק מהמשחק, והכול עובד גם בלי אינטרנט"]},{"v":"1.12.1","d":"19.12.2026","items":["תרגול משופר: מסמנים × בעצמכם על המשבצות שאי אפשר לשבת בהן, כל × מוסבר, ובסוף הקשה כפולה מושיבה את הינשוף","המשבצות הרלוונטיות מסומנות במסגרת, והמקום הנכון מהבהב עם הסבר","לוחות גדולים מנצלים את רוחב הטלפון: מסגרת דקה יותר, תעלות דקות יותר, ותיקון שבגללו לוח 8×8 הוקטן בגרסה הקודמת"]},{"v":"1.12.0","d":"19.12.2026","items":["תרגול אינטראקטיבי: שלושה לוחות קטנים, חוק בכל אחד, שפותרים לבד (נפתח לשחקנים חדשים, וזמין תמיד במסך \"איך משחקים\")","לוחות 7×7 ומעלה ברורים יותר: × גדול וכהה יותר, ינשופים גדולים יותר, ופחות עמעום","במסך הבית שורת ניקוד במקום הספירה לחידה הבאה","המסך לא מחשיך בזמן שחושבים על לוח"]},{"v":"1.11.0","d":"19.12.2026","items":["עקומת קושי חלקה: לכל לוח יש ציון קושי (כמות צעדי ההסקה, הצעדים הקשים, הטכניקה הקשה ביותר וכמה הלוח פתוח כשנדרש צעד קשה), והקריירה בוחרת לוח שמתאים לשלב","כל פרק מטפס בהדרגה, ואתגר הפרק הוא תמיד הלוח הקשה בפרק"]},{"v":"1.10.0","d":"19.12.2026","items":["שם חדש: הינשוף · חידות היגיון","כלכלה מאוזנת: נוצות ורמזים מרוויחים בעבודה, ורמז הוא שוב משהו ששווה לשמור","\"מסלול הקריירה\" נקרא עכשיו \"המסע ביער\", והכפתור הראשי אומר \"המשך לשלב\"","תיקונים: לוח זהה בכל מכשיר, ינשוף מזכה בניקוד פעם אחת, ומשחק שלא הסתיים לא נמחק ביום חדש"]},{"v":"1.9.0","d":"19.12.2026","items":["ניהול גרסאות: מספר הגרסה מופיע בהגדרות, וחלון \"מה חדש\" נפתח אחרי עדכון","מידע משפטי: תנאי שימוש, מדיניות פרטיות, הצהרת נגישות וזכויות יוצרים","אזורי הצבע בלוח מצוירים כצורה אחת: כל הפינות מעוגלות, גם הפנימיות, בלי תפרים בין משבצות"]},{"v":"1.8.0","d":"19.12.2026","items":["מסך חגיגה חדש: במה תלת-ממדית לינשוף, כותרת תלת-ממדית וכרטיס סיכום מסודר שנכנס בכל טלפון","שורת החוקים בזמן המשחק דקה ושקטה יותר"]},{"v":"1.7.0","d":"19.12.2026","items":["10 פרקים חדשים (11 עד 20), לכל אחד נקודת ציון משלו","אחרי פרק 20 היער עובר עונות: סתיו, חורף ואביב"]},{"v":"1.6.0","d":"19.12.2026","items":["עיצוב תלת-ממדי רך במפה, במסך הבית, בלוח, בכרטיסים ובכפתורים","פינות פנימיות נקיות בלוח ומסך משחק רגוע יותר"]},{"v":"1.5.0","d":"19.12.2026","items":["קריירה שמתקדמת מהר יותר, מפה עם נחלים, גשרים ויערות","אתגר הפרק, וינשופים שממצמצים וקופצים על הלוח"]},{"v":"1.4.0","d":"19.12.2026","items":["טעות מבטלת בונוס במקום להוריד נקודות","חידה יומית קלה ומסודרת יותר"]},{"v":"1.3.0","d":"19.12.2026","items":["מסך בית רגוע, צליל עיפרון ל-×, הקשה והקשה כפולה","חבילות ינשופים שמרוויחים, ושני סוגי רמזים עם הסבר"]},{"v":"1.2.0","d":"19.12.2026","items":["כל הלוחות פתירים בהיגיון בלבד","מסך בית, קושי שעולה בקריירה וניקוד חי"]},{"v":"1.1.0","d":"19.12.2026","items":["חידה יומית, מסלול התקדמות, אוסף ינשופים ומערכת תגמולים"]},{"v":"1.0.0","d":"19.12.2026","items":["הגרסה הראשונה של המשחק"]}];
+const CHANGES=[{"v":"2.4.0","d":"25.12.2026","items":["גופן חדש, עגול ורך, וטקסטים גדולים יותר","כפתור החזרה של הטלפון סוגר דבר אחד בכל פעם, ולא יוצא מהמשחק","חזרה מהאוסף או מהמפה אחרי ניצחון ממשיכה לשלב הבא","כוכב שלישי רק על פתרון בלי טעויות, בלי עזרה ובזמן היעד של הלוח","ניקוד חדש: לוחות קשים שווים יותר","פרסים מאוזנים: נוצות, חבילות ומתנות מגיעות לאט יותר, וכל קלף חדש מרגש יותר"]},{"v":"2.3.0","d":"24.12.2026","items":["הינשוף של המשחק קם לתחייה: דמות תלת ממדית עם הבעות, שמלווה אתכם מעל הלוח","16 ינשופים חדשים, ולכל אחד משהו משלו: צעיף, משקפיים, כובע קש, פרח או כתר","כפתורי עץ: הכפתור הראשי תלוי על הענף של הינשוף, ומסך בית חי","יער חדש במפת המסע, בארבע עונות","הלוח מגיב לכל מהלך: הנקודות עפות לניקוד והאזור זוהר","הגופן והציורים הם חלק מהמשחק, והכול עובד גם בלי אינטרנט"]},{"v":"1.12.1","d":"19.12.2026","items":["תרגול משופר: מסמנים × בעצמכם על המשבצות שאי אפשר לשבת בהן, כל × מוסבר, ובסוף הקשה כפולה מושיבה את הינשוף","המשבצות הרלוונטיות מסומנות במסגרת, והמקום הנכון מהבהב עם הסבר","לוחות גדולים מנצלים את רוחב הטלפון: מסגרת דקה יותר, תעלות דקות יותר, ותיקון שבגללו לוח 8×8 הוקטן בגרסה הקודמת"]},{"v":"1.12.0","d":"19.12.2026","items":["תרגול אינטראקטיבי: שלושה לוחות קטנים, חוק בכל אחד, שפותרים לבד (נפתח לשחקנים חדשים, וזמין תמיד במסך \"איך משחקים\")","לוחות 7×7 ומעלה ברורים יותר: × גדול וכהה יותר, ינשופים גדולים יותר, ופחות עמעום","במסך הבית שורת ניקוד במקום הספירה לחידה הבאה","המסך לא מחשיך בזמן שחושבים על לוח"]},{"v":"1.11.0","d":"19.12.2026","items":["עקומת קושי חלקה: לכל לוח יש ציון קושי (כמות צעדי ההסקה, הצעדים הקשים, הטכניקה הקשה ביותר וכמה הלוח פתוח כשנדרש צעד קשה), והקריירה בוחרת לוח שמתאים לשלב","כל פרק מטפס בהדרגה, ואתגר הפרק הוא תמיד הלוח הקשה בפרק"]},{"v":"1.10.0","d":"19.12.2026","items":["שם חדש: הינשוף · חידות היגיון","כלכלה מאוזנת: נוצות ורמזים מרוויחים בעבודה, ורמז הוא שוב משהו ששווה לשמור","\"מסלול הקריירה\" נקרא עכשיו \"המסע ביער\", והכפתור הראשי אומר \"המשך לשלב\"","תיקונים: לוח זהה בכל מכשיר, ינשוף מזכה בניקוד פעם אחת, ומשחק שלא הסתיים לא נמחק ביום חדש"]},{"v":"1.9.0","d":"19.12.2026","items":["ניהול גרסאות: מספר הגרסה מופיע בהגדרות, וחלון \"מה חדש\" נפתח אחרי עדכון","מידע משפטי: תנאי שימוש, מדיניות פרטיות, הצהרת נגישות וזכויות יוצרים","אזורי הצבע בלוח מצוירים כצורה אחת: כל הפינות מעוגלות, גם הפנימיות, בלי תפרים בין משבצות"]},{"v":"1.8.0","d":"19.12.2026","items":["מסך חגיגה חדש: במה תלת-ממדית לינשוף, כותרת תלת-ממדית וכרטיס סיכום מסודר שנכנס בכל טלפון","שורת החוקים בזמן המשחק דקה ושקטה יותר"]},{"v":"1.7.0","d":"19.12.2026","items":["10 פרקים חדשים (11 עד 20), לכל אחד נקודת ציון משלו","אחרי פרק 20 היער עובר עונות: סתיו, חורף ואביב"]},{"v":"1.6.0","d":"19.12.2026","items":["עיצוב תלת-ממדי רך במפה, במסך הבית, בלוח, בכרטיסים ובכפתורים","פינות פנימיות נקיות בלוח ומסך משחק רגוע יותר"]},{"v":"1.5.0","d":"19.12.2026","items":["קריירה שמתקדמת מהר יותר, מפה עם נחלים, גשרים ויערות","אתגר הפרק, וינשופים שממצמצים וקופצים על הלוח"]},{"v":"1.4.0","d":"19.12.2026","items":["טעות מבטלת בונוס במקום להוריד נקודות","חידה יומית קלה ומסודרת יותר"]},{"v":"1.3.0","d":"19.12.2026","items":["מסך בית רגוע, צליל עיפרון ל-×, הקשה והקשה כפולה","חבילות ינשופים שמרוויחים, ושני סוגי רמזים עם הסבר"]},{"v":"1.2.0","d":"19.12.2026","items":["כל הלוחות פתירים בהיגיון בלבד","מסך בית, קושי שעולה בקריירה וניקוד חי"]},{"v":"1.1.0","d":"19.12.2026","items":["חידה יומית, מסלול התקדמות, אוסף ינשופים ומערכת תגמולים"]},{"v":"1.0.0","d":"19.12.2026","items":["הגרסה הראשונה של המשחק"]}];
 
 // nine well-separated hues; colours are assigned so that neighbouring regions never look alike
 const COLORS=['#f0605d','#f7952f','#f5c22f','#84c944','#27ad94','#46a3f0','#8d6ee0','#f382b7','#8b9bb3'];
@@ -1068,23 +1071,34 @@ const shiftDay=(o,k)=>{const d=new Date(o.y,o.m,o.d+k);return{y:d.getFullYear(),
 const chapter=L=>{const c=Math.floor((L-1)/10),s=Math.floor(c/CHAPTERS.length)%SEASONS.length;return{num:c+1,name:CHAPTERS[c%CHAPTERS.length]+(s?` ב${SEASONS[s]}`:''),season:s}};
 
 /* economy */
-// a hint should cost about 4-5 solved levels; free hints are a treat, not a flood
-const ECON={hearts:3,hintStart:3,hintPrice:60,freezePrice:60,packPrice:120,rarePackPrice:260,heartsPrice:40,chestEvery:8,packGoal:12,xhStart:5,xhPrice:25,luckyChance:.08,
-  base:{5:5,6:6,7:8,8:10,9:12}};
-const LOGIN=[{fe:10},{fe:15,x:1},{fe:20},{fe:0,h:1},{fe:25,x:1,card:'r'},{fe:30,x:2},{fe:50,h:1,x:2,card:'e',fz:1}];
+// Pace, for about 10 levels and the daily puzzle a day: roughly one card a day and a full collection in 3-5 weeks;
+// a hint costs about 4 levels of income. Free hints are a treat, not a flood. tests/economy.test.mjs guards these limits.
+const ECON={hearts:3,feStart:20,hintStart:2,xhStart:3,hintPrice:60,xhPrice:25,freezePrice:60,heartsPrice:30,packPrice:200,rarePackPrice:450,
+  base:{5:2,6:3,7:4,8:5,9:6},star3:2,daily:6,luckyChance:.05,challenge:25,challengePack:3,chestEvery:10,chestFe:10,packGoal:20,rareEvery:4,pity:5,questFe:15};
+const LOGIN=[{fe:5},{fe:8},{fe:10},{fe:0,x:1},{fe:12},{fe:15,x:1},{fe:25,h:1,card:'r'}];
+// the time for the third star: a bigger and harder board (diff = the generator's difficulty score) gets more
+const starTime=(n,diff)=>Math.round((1.2*n*n+2.5*diff)/5)*5;
+// slips = mistakes + every hint of both kinds + starting over after running out of hearts
+const starsFor=(slips,t,par)=>slips>1?1:slips||t>par?2:3;
+const r5=v=>Math.round(v/5)*5;
+const owlPts=(n,combo)=>r5((10+2*(n-5))*Math.min(2,1+(combo-1)*.25));
+const bonuses=(n,diff,t,par)=>({fin:r5(10*n+diff),clean:10*n,spd:r5(Math.max(0,1-t/par)*10*n)});
+// feathers and pack points for a board solved for the first time; quick random boards are not a way to farm packs
+const feathersFor=(n,st,m)=>Math.round((ECON.base[n]+(st===3?ECON.star3:0)+(m==='day'?ECON.daily:0))*(m==='rnd'?.5:1));
+const packPts=(n,st,m)=>m==='rnd'?(n>=7&&st===3?1:0):(st===3?2:1)+(m==='day'?1:0);
 const QUESTS=[
- {id:'solve3',i:'ic-map',t:'לפתור 3 שלבים',n:3,ev:'solve',r:15},
- {id:'solve5',i:'ic-map',t:'לפתור 5 שלבים',n:5,ev:'solve',r:20},
- {id:'nohint',i:'ic-find',t:'לפתור 2 שלבים בלי רמזים',n:2,ev:'nohint',r:15},
- {id:'perfect',i:'star',t:'לפתור שלב בלי טעויות ובלי רמזים',n:1,ev:'perfect',r:15},
- {id:'daily',i:'ic-cal',t:'לפתור את החידה היומית',n:1,ev:'daily',r:15},
- {id:'big',i:'ic-xhint',t:'לפתור שלב בגודל 7×7 ומעלה',n:1,ev:'big',r:15},
- {id:'owls',i:'owlh',t:'להושיב 25 ינשופים',n:25,ev:'owl',r:10},
- {id:'combo',i:'ic-trophy',t:'להגיע לקומבו ×5',n:1,ev:'combo5',r:15},
- {id:'fast',i:'ic-clock',t:'לפתור שלב בפחות מ-2 דקות',n:1,ev:'fast',r:15}];
+ {id:'solve3',i:'ic-map',t:'לפתור 3 שלבים',n:3,ev:'solve',r:8},
+ {id:'solve5',i:'ic-map',t:'לפתור 5 שלבים',n:5,ev:'solve',r:12},
+ {id:'nohint',i:'ic-find',t:'לפתור 2 שלבים בלי רמזים',n:2,ev:'nohint',r:8},
+ {id:'perfect',i:'star',t:'לפתור 2 שלבים בלי טעויות ובלי רמזים',n:2,ev:'perfect',r:8},
+ {id:'daily',i:'ic-cal',t:'לפתור את החידה היומית',n:1,ev:'daily',r:8},
+ {id:'big',i:'ic-xhint',t:'לפתור שלב בגודל 7×7 ומעלה',n:1,ev:'big',r:8},
+ {id:'owls',i:'owlh',t:'להושיב 40 ינשופים',n:40,ev:'owl',r:8},
+ {id:'combo',i:'ic-trophy',t:'להגיע לקומבו ×6',n:1,ev:'combo6',r:8},
+ {id:'fast',i:'ic-clock',t:'לפתור לוח 6×6 ומעלה בפחות מ-2 דקות',n:1,ev:'fast',r:8}];
 
 let S={v:VER,mode:'car',car:{lvl:1,max:1},rnd:{n:6,d:0,seed:1},best:{},stars:{},times:{},score:0,auto:true,snd:true,vib:true,rules:true,first:'x',
-  cur:{},daily:{done:{}},coll:{1:1},skin:1,dry:0,fe:50,inv:{hint:ECON.hintStart,xh:ECON.xhStart,freeze:0},login:{last:null,streak:0,total:0,claimed:null},q:null,solved:0};
+  cur:{},daily:{done:{}},coll:{1:1},skin:1,dry:0,fe:ECON.feStart,inv:{hint:ECON.hintStart,xh:ECON.xhStart,freeze:0},login:{last:null,streak:0,total:0,claimed:null},q:null,solved:0};
 let P,M=[],hist=[],t=0,hints=0,xu=0,miss=0,extra=0,lsc=0,pen=0,combo=0,mc=0,done=false,cells=[],units=[],drag=null,TD=today(),pending=null,discCtx='win',RC=[],FP='',scored=new Set(),LK='',LM='';
 const hot=window.claude?.hot;
 const mode=()=>S.mode;
@@ -1213,11 +1227,10 @@ function showHome(){
   document.body.dataset.v='home';closeAllViews();homeUI();walletUI();scrollTo(0,0);
 }
 function play(m,o={}){
-  S.mode=m;document.body.dataset.v='game';if(location.hash!=='#game')location.hash='game';
+  S.mode=m;document.body.dataset.v='game';navSync();
   load(o);scrollTo(0,0);
 }
-addEventListener('hashchange',()=>{if(location.hash!=='#game'&&document.body.dataset.v==='game'){save();showHome()}});
-function goHome(){if(HX)closeHint();save();if(location.hash==='#game')history.back();else showHome()}
+function goHome(){if(HX)closeHint();save();if(done)skipDone();showHome()}
 
 function homeUI(){
   TD=today();
@@ -1277,7 +1290,7 @@ function load(o={}){
   // the three rules stay in sight only while the game is new; after that they live under help
   $('rstrip').hidden=m!=='car'||S.car.max>5;
   heartsUI();walletUI();scoreUI();comboUI();
-  $('win').hidden=true;
+  closeOv('win');
   paint(true);save();
   if(!done&&heartsLeft()<=0)setTimeout(outOfHearts,300);
   if(o.intro&&m==='car'){const L=S.car.lvl,prev=careerSpec(L-1);let txt=null;
@@ -1332,12 +1345,12 @@ function paint(quiet,from=-1){
   if(!done&&A.owls.length===n&&!A.bad.size)win();
 }
 
-/* collectible draw: weighted by rarity, never below the tier "min"; after 4 draws without a new owl, the next one is always new */
+/* collectible draw: weighted by rarity, never below the tier "min"; after ECON.pity draws without a new owl, the next one is always new */
 const RANK={c:0,r:1,e:2,l:3};
 function draw(min='c'){
   let pool=OWLS.filter(o=>RANK[o.r]>=RANK[min]);
   const missing=OWLS.filter(o=>!S.coll[o.id]),missIn=pool.filter(o=>!S.coll[o.id]);
-  if(S.dry>=4&&missing.length)pool=missIn.length?missIn:missing;
+  if(S.dry>=ECON.pity&&missing.length)pool=missIn.length?missIn:missing;
   const cnt={};pool.forEach(o=>cnt[o.r]=(cnt[o.r]||0)+1);
   const w=pool.map(o=>TW[o.r]/cnt[o.r]),tot=w.reduce((a,b)=>a+b,0);
   let p=Math.random()*tot,i=0;while(i<pool.length-1&&p>w[i]){p-=w[i];i++}
@@ -1363,56 +1376,55 @@ function sparks(c,n){
 }
 /* score: every correct owl scores, a streak of correct owls multiplies it */
 function owlPoints(k){
-  scored.add(k);combo++;mc=Math.max(mc,combo);const base=40+10*(P.n-5),mult=Math.min(3,1+(combo-1)*.5),pts=Math.round(base*mult/5)*5;
+  scored.add(k);combo++;mc=Math.max(mc,combo);const pts=owlPts(P.n,combo);
   lsc+=pts;comboUI();scoreUI(false);flyPts(k,pts);
   const rg=B.querySelector(`.reg[data-r="${P.reg[k]}"]`);if(rg){rg.classList.remove('lit');void rg.getBoundingClientRect();rg.classList.add('lit');setTimeout(()=>rg.classList.remove('lit'),800)}
   sparks(cells[k],4+Math.min(combo,6));
   palDo('yes');cells[k].classList.add('i-joy');setTimeout(()=>cells[k]?.classList.remove('i-joy'),950);
-  if(combo===5)questEv('combo5');
+  if(combo===6)questEv('combo6');
 }
 
 function win(){
   done=true;
-  const m=mode(),day=m==='day',rnd=m==='rnd',k=key(),n=P.n,perfect=!hints&&!xu&&!miss;
-  const st=3-Math.min(2,hints+(xu>=2?1:0)+(miss?1:0));
+  const m=mode(),day=m==='day',rnd=m==='rnd',k=key(),n=P.n,again=S.re?.[m]===k,perfect=!hints&&!xu&&!miss&&!again,par=starTime(n,P.score);
+  const st=starsFor(hints+xu+miss+(again?1:0),t,par);if(S.re)delete S.re[m];
   // level bonuses on top of the owl points
   // level score = points for each owl placed during play + bonuses at the end (shown as a breakdown in the celebration)
-  const par=n*n*3,fin=150+50*n,spd=Math.max(0,par-t)*3,
+  const {fin,clean,spd}=bonuses(n,P.score,t,par),
     // [name, points counted, points cancelled by mistakes]: 1st mistake cancels the clean-solve bonus, 2nd the speed bonus, 3rd halves the finish bonus
-    parts=[['ינשופים במקום',lsc,0],miss>=3?['סיום השלב (חצי)',Math.round(fin/2),0]:['סיום השלב',fin,0],!hints&&!xu?(miss?['בלי טעויות',0,250]:['בלי טעויות ורמזים',250,0]):null,spd?(miss>=2?['מהירות',0,spd]:['מהירות',spd,0]):null].filter(p=>p&&(p[1]||p[2]));
+    parts=[['ינשופים במקום',lsc,0],miss>=3?['סיום השלב (חצי)',r5(fin/2),0]:['סיום השלב',fin,0],!hints&&!xu&&!again?(miss?['בלי טעויות',0,clean]:['בלי טעויות ורמזים',clean,0]):null,spd?(miss>=2?['מהירות',0,spd]:['מהירות',spd,0]):null].filter(p=>p&&(p[1]||p[2]));
   let first=false,prev=null,avg=null;
   if(day){const p=S.daily.done[dkey(TD)];first=!p;S.daily.done[dkey(TD)]={t:p?Math.min(p.t,t):t,st:Math.max(p?.st||0,st)}}
-  else if(rnd)first=true;
+  else if(rnd){first=S.rk!==k;S.rk=k} // playing the same random board again pays nothing
   else{prev=S.best[k];first=prev==null;if(prev==null||t<prev)S.best[k]=t;S.stars[k]=Math.max(S.stars[k]||0,st)}
   const arr=S.times[n]||(S.times[n]=[]);if(arr.length)avg=arr.reduce((a,b)=>a+b,0)/arr.length;arr.push(t);if(arr.length>30)arr.shift();
   const levelScore=parts.reduce((a,p)=>a+p[1],0);if(first)S.score+=levelScore;
   // feathers
-  const base=ECON.base[n]||20;
-  let fe=first?Math.round((base+(st===3?3:0)+(perfect?3:0)+(day?20:0))*(rnd?.5:1)):0;
+  let fe=first?feathersFor(n,st,m):0;
   const lucky=first&&Math.random()<ECON.luckyChance;if(lucky)fe*=2;
   S.fe+=fe;
-  const challenge=m==='car'&&first&&careerSpec(S.car.lvl).boss;if(challenge)S.fe+=50;
+  const challenge=m==='car'&&first&&careerSpec(S.car.lvl).boss;if(challenge)S.fe+=ECON.challenge;
   let chest=null;
-  if(first&&!day){S.solved=(S.solved||0)+1;if(S.solved%ECON.chestEvery===0){chest={fe:15,h:(S.solved/ECON.chestEvery)%3===0?1:0,x:1};S.fe+=chest.fe;S.inv.hint+=chest.h;S.inv.xh+=chest.x}}
-  const ppBefore=S.pp||0,ppGain=(!first?0:day?4+st:rnd?Math.max(1,st-1):st+(perfect?1:0))+(challenge?4:0);
+  if(first&&m==='car'){S.solved=(S.solved||0)+1;if(S.solved%ECON.chestEvery===0){chest={fe:ECON.chestFe,h:(S.solved/ECON.chestEvery)%3===0?1:0,x:1};S.fe+=chest.fe;S.inv.hint+=chest.h;S.inv.xh+=chest.x}}
+  const ppBefore=S.pp||0,ppGain=(first?packPts(n,st,m):0)+(challenge?ECON.challengePack:0);
   S.pp=ppBefore+ppGain;pending=null;
-  if(S.pp>=ECON.packGoal){S.pp-=ECON.packGoal;S.packs=(S.packs||0)+1;pending=draw(S.packs%3===0||day?'r':'c')}
+  if(S.pp>=ECON.packGoal){S.pp-=ECON.packGoal;S.packs=(S.packs||0)+1;pending=draw(S.packs%ECON.rareEvery===0?'r':'c')}
   const ppShow={from:ppBefore,gain:ppGain,full:!!pending};
   if(!day&&!rnd&&first){S.car.max=Math.max(S.car.max,S.car.lvl+1)}
-  questEv('solve');if(!hints)questEv('nohint');if(perfect)questEv('perfect');if(day)questEv('daily');if(n>=7)questEv('big');if(t<120)questEv('fast');
+  if(first){questEv('solve');if(!hints&&!xu)questEv('nohint');if(perfect)questEv('perfect');if(day)questEv('daily');if(n>=7)questEv('big');if(n>=6&&t<120)questEv('fast')}
   save();walletUI();
 
   // celebration content
-  const titles=perfect?['מושלם!','מדהים!','מבריק!','גאוני!']:['כל הכבוד!','איזה ינשוף!','יפה מאוד!','הצלחת!'];
+  const titles=st===3?['מושלם!','מדהים!','מבריק!','גאוני!']:['כל הכבוד!','איזה ינשוף!','יפה מאוד!','הצלחת!'];
   const ttl=titles[Math.floor(Math.random()*titles.length)];$('wt').textContent=$('wt').dataset.t=ttl;
   $('stars').innerHTML=[1,2,3].map(()=>STAR(false)).join('');
   $('wp').textContent=praise({perfect,fast:t<par/2,n,day,rnd});
   // one line of facts: which board, how long it took, and what made it special
-  const note=prev!=null&&t<prev?'שיא חדש':day&&streak()>1?`רצף של ${streak()} ימים`:'';
+  const note=perfect&&st<3?`לכוכב שלישי: עד ${fmt(par)}`:prev!=null&&t<prev?'שיא חדש':day&&streak()>1?`רצף של ${streak()} ימים`:'';
   $('wl').innerHTML=`${day?'חידה יומית':rnd?`${n}×${n} · ${RNDD[S.rnd.d].t}`:`שלב ${S.car.lvl}`} · <b>${fmt(t)}</b>${note?` · ${note}`:''}`;
-  $('wbd').innerHTML=parts.map(p=>p[2]?`<div class="off" title="בוטל בגלל טעות"><span>${p[0]}</span><s>${num(p[2])}</s></div>`:`<div><span>${p[0]}</span><b>+${num(p[1])}</b></div>`).join('');
+  $('wbd').innerHTML=parts.map(p=>p[2]?`<div class="off" title="בוטל בגלל טעות"><span>${p[0]}</span><s>${num(p[2])}</s></div>`:`<div><span>${p[0]}</span><b>+${num(p[1])}</b></div>`).join('')+`<div><span>זמן היעד</span><b>${fmt(par)}</b></div>`;
   lsc=levelScore;scoreUI(true);
-  $('wrew').innerHTML=`<span class="pill" aria-label="ניקוד">${TR}<b id="wsc">0</b></span>`+(fe?`<span class="pill" aria-label="נוצות">${FE}<b id="wfe">0</b></span>`:'')+(lucky?'<span class="pill lucky">מזל! נוצות כפולות</span>':'')+(challenge?'<span class="pill chest">אתגר הפרק: 50 נוצות</span>':'')+
+  $('wrew').innerHTML=`<span class="pill" aria-label="ניקוד">${TR}<b id="wsc">0</b></span>`+(fe?`<span class="pill" aria-label="נוצות">${FE}<b id="wfe">0</b></span>`:'')+(lucky?'<span class="pill lucky">מזל! נוצות כפולות</span>':'')+(challenge?`<span class="pill chest">אתגר הפרק: ${ECON.challenge} נוצות</span>`:'')+
     (chest?`<span class="pill chest">${CH}${chest.fe} נוצות${chest.h?', מציאת ינשוף':''} וסימון ×</span>`:'');
   // the pack meter fills during the celebration; a full meter means a pack to open
   const showCp=ppGain>0,PK='<svg viewBox="0 0 24 24"><use href="#ic-card"/></svg>';
@@ -1444,7 +1456,7 @@ function praise({perfect,fast,n,day}){
   return pick(['חשיבה צלולה, פתרון יפה!','הינשופים יושבים בדיוק במקום. כל הכבוד!']);
 }
 function celebrate({st,fe,levelScore}){
-  if(!done)return;
+  if(!done||document.body.dataset.v!=='game')return;
   openOv('win');sfx.win();flash();
   const wb=$('win').querySelector('.wbox');wb.style.zoom='';const fit=Math.min(innerWidth>900&&innerHeight>820?1.2:1,(innerHeight-20)/(wb.offsetHeight+8));if(fit!==1)wb.style.zoom=Math.max(.72,fit).toFixed(3);
   const W=innerWidth,H=innerHeight;
@@ -1474,7 +1486,7 @@ function outOfHearts(){
   ask({sad:1,t:'נגמרו הלבבות',p:`אפשר להתחיל את השלב מחדש בחינם, או להמשיך מאיפה שהפסקת עם 3 לבבות נוספים ב-${ECON.heartsPrice} נוצות (יש לך ${S.fe}).`,
     y:`להמשיך · ${ECON.heartsPrice} נוצות`,yOk:S.fe>=ECON.heartsPrice,n:'להתחיל מחדש',
     onY:()=>{S.fe-=ECON.heartsPrice;extra+=3;heartsUI();walletUI();save();toast('קיבלת 3 לבבות')},
-    onN:()=>{S.cur[mode()]=null;load()}});
+    onN:()=>{(S.re||={})[mode()]=key();S.cur[mode()]=null;load()}});
 }
 document.addEventListener('click',e=>{if(e.detail&&e.target.closest('button:not(.c),summary'))sfx.tap()},true);
 let askCb=null;
@@ -1486,11 +1498,35 @@ $('askn').onclick=()=>{const o=askCb;closeOv('ask');o?.onN?.()};
 /* overlays and views */
 const OVS=['win','disc','zoom','set','ask','login','rndp','news','tut'],VIEWS=['pathv','album','rewv','helpv','aboutv'];
 const unlock=()=>{if(OVS.every(x=>$(x).hidden)&&VIEWS.every(x=>$(x).hidden))document.body.classList.remove('lock')};
-const closeOv=id=>{$(id).hidden=true;unlock()};
-const openOv=id=>{$('toast').classList.remove('on');$(id).hidden=false;document.body.classList.add('lock')};
-function openView(id){$(id).hidden=false;document.body.classList.add('lock')}
-function closeView(id){$(id).hidden=true;unlock();if(document.body.dataset.v==='home')homeUI()}
-function closeAllViews(){OVS.concat(VIEWS).forEach(id=>$(id).hidden=true);unlock()}
+// everything open above the current screen, bottom to top
+const lay=[],layOn=id=>{const i=lay.indexOf(id);if(i>=0)lay.splice(i,1);lay.push(id);navSync()},layOff=id=>{const i=lay.indexOf(id);if(i>=0)lay.splice(i,1);navSync()};
+const closeOv=id=>{$(id).hidden=true;unlock();layOff(id)};
+const openOv=id=>{$('toast').classList.remove('on');$(id).hidden=false;document.body.classList.add('lock');layOn(id)};
+// a screen opened from another screen goes above it, wherever it stands in the page
+function openView(id){layOn(id);$(id).style.zIndex=15+Math.min(4,VIEWS.filter(x=>x!==id&&!$(x).hidden).length);$(id).hidden=false;document.body.classList.add('lock')}
+function closeView(id){$(id).hidden=true;unlock();layOff(id);
+  if(!$('rewv').hidden)renderRew();if(!$('album').hidden)renderAlbum();
+  if(document.body.dataset.v==='home')homeUI();else if(done&&!lay.length)resume()}
+function closeAllViews(){OVS.concat(VIEWS).forEach(id=>$(id).hidden=true);unlock();lay.length=0;navSync()}
+// back from the collection or the map after a win: the solved board has nothing left to do, so the next one opens
+function resume(){if(mode()==='day')goHome();else load({intro:true})}
+
+/* the phone's back button closes one thing at a time: a card, then the screen under it, then the board, and only then the game.
+   The browser history holds one entry for each open layer; hd is how many there are now. */
+let hd=history.state?.d|0,hBusy=false,hOff=false,hT=0;
+const backOf={hxc:()=>closeHint(),win:()=>$('whome').onclick(),disc:()=>discCtx==='win'?$('whome').onclick():$('dgo').onclick(),tut:()=>{tutDone=null;closeOv('tut')}};
+function backOne(){const id=lay.at(-1);if(id)(backOf[id]||(()=>OVS.includes(id)?closeOv(id):closeView(id)))();else if(document.body.dataset.v==='game')goHome()}
+const depth=()=>(document.body.dataset.v==='game'?1:0)+lay.length;
+function navSync(){clearTimeout(hT);hT=setTimeout(navDo,0)}
+function navDo(){
+  if(hBusy||hOff)return;const w=depth();
+  try{while(hd<w)history.pushState({d:hd+1},'',location.pathname+location.search),hd++;
+    if(hd>w){const n=hd-w;hd=w;hBusy=true;history.go(-n);setTimeout(()=>{if(hBusy){hBusy=false;navDo()}},700)}}catch(e){hOff=true}
+}
+addEventListener('popstate',e=>{
+  const d=e.state?.d|0;if(hBusy){hBusy=false;hd=d;navDo();return}
+  const back=d<hd;hd=d;if(back)for(let i=0;i<9&&depth()>d;i++)backOne();navSync();
+});
 
 function next(){closeOv('win');closeOv('disc');const m=mode();
   if(m==='day'){goHome();return}
@@ -1610,8 +1646,7 @@ B.addEventListener('keydown',e=>{
   else if(e.key==='Backspace'||e.key==='Delete'){e.preventDefault();setCell(k,0)}
 });
 addEventListener('keydown',e=>{
-  if(e.key==='Escape'&&HX){closeHint();return}
-  if(e.key==='Escape'){for(const id of['zoom','set','rndp'])if(!$(id).hidden){closeOv(id);return}for(const id of['helpv','rewv','album','pathv'])if(!$(id).hidden){closeView(id);return}}
+  if(e.key==='Escape'&&lay.length)backOne();
 });
 function undo(){if(done||!hist.length)return;M=hist.pop();combo=0;comboUI();sfx.clear();paint(true);save()}
 $('hint').onclick=hint;
@@ -1669,9 +1704,9 @@ function hintX(){
   cells.forEach((c,k)=>{const tg=d.cells.includes(k),fo=d.focus.includes(k);c.classList.toggle('tg',tg);c.classList.toggle('ow',tg&&d.kind==='owl');c.classList.toggle('fo',fo&&!tg);c.classList.toggle('dim',!tg&&!fo);
     if(tg){const dd=Math.max(Math.abs(Math.floor(k/n)-Math.floor(c0/n)),Math.abs(k%n-c0%n));c.style.setProperty('--d',`${dd*50}ms`)}});
   $('hxt').innerHTML=d.text;$('hxgo').textContent=d.btn||(d.cells.length>1?`לסמן × ב-${d.cells.length} משבצות`:'לסמן ×');
-  hudAt();$('hxc').hidden=false;$('hxgo').focus({preventScroll:true});
+  hudAt();$('hxc').hidden=false;layOn('hxc');$('hxgo').focus({preventScroll:true});
 }
-function closeHint(){HX=null;document.body.classList.remove('hintmode');$('hxc').hidden=true;cells.forEach(c=>c.classList.remove('tg','ow','fo','dim'))}
+function closeHint(){HX=null;document.body.classList.remove('hintmode');$('hxc').hidden=true;layOff('hxc');cells.forEach(c=>c.classList.remove('tg','ow','fo','dim'))}
 function applyHint(){
   const d=HX;if(!d)return;closeHint();
   S.inv.xh--;xu++;walletUI();combo=0;comboUI();
@@ -1911,12 +1946,12 @@ function checkLogin(){
   L.total=(L.total||0)+1;L.last=td;save();
 }
 const loginDay=()=>(S.login.streak-1)%7;
-const loginReward=i=>{const w=Math.floor((S.login.streak-1)/7),r={...LOGIN[i]};r.fe+=Math.min(3,w)*5;return r};
+const loginReward=i=>{const w=Math.floor((S.login.streak-1)/7),r={...LOGIN[i]};if(r.fe)r.fe+=Math.min(3,w)*2;return r};
 function calHTML(){
   const now=loginDay(),got=S.login.claimed===dkey(TD);
   return LOGIN.map((_,i)=>{const r=loginReward(i),st=i<now||(i===now&&got)?'got':i===now?'now':'';
-    const ico=i===6?CH:r.card?'<svg viewBox="0 0 24 24"><use href="#ic-card"/></svg>':r.h?HI:FE;
-    return`<div class="${st}"><span>${i+1}</span>${ico}<b>${r.fe||r.h||''}</b></div>`}).join('');
+    const ico=i===6?CH:r.card?'<svg viewBox="0 0 24 24"><use href="#ic-card"/></svg>':r.h?HI:r.fe?FE:'<svg viewBox="0 0 24 24"><use href="#ic-xhint"/></svg>';
+    return`<div class="${st}"><span>${i+1}</span>${ico}<b>${r.fe||r.h||r.x||''}</b></div>`}).join('');
 }
 function showLogin(){
   if(!loginNow())return;
@@ -1928,7 +1963,7 @@ $('lgget').onclick=()=>{
   const r=loginReward(loginDay());S.login.claimed=dkey(TD);
   S.fe+=r.fe;S.inv.hint+=r.h||0;S.inv.xh+=r.x||0;if(r.fz)S.inv.freeze+=r.fz;
   let card=r.card?draw(r.card):null;
-  if(S.login.total%10===0&&!card)card=draw('r');
+  if(S.login.total%30===0&&!card)card=draw('r');
   save();walletUI();closeOv('login');sfx.coin();
   const [x,y]=at($('wallet'));FX.burst(x,y,30,['#ffd489','#fff3d2'],{kind:'spark',v:6});
   toast(`קיבלת ${[r.fe?`${r.fe} נוצות`:'',r.h?'מציאת ינשוף':'',r.x?(r.x===1?'סימון ×':`${r.x} סימוני ×`):'',r.fz?'שומר רצף':''].filter(Boolean).join(', ')}`);
@@ -1953,12 +1988,12 @@ function renderRew(){
    `<div class="sec"><h3>מתנה יומית${loginNow()?'<button class="ab ready" id="rlog">לקבל</button>':''}</h3><div class="cal">${calHTML()}</div></div>`+
    `<div class="sec"><h3>משימות היום</h3>`+q.list.map((it,i)=>{const d=QUESTS.find(x=>x.id===it.id),ok=it.p>=d.n;
       return`<div class="q"><svg viewBox="0 0 ${d.i==='owlh'?'100 100':'24 24'}"><use href="#${d.i}"/></svg><div>${d.t}</div><button class="ab${ok&&!it.c?' ready':''}" data-q="${i}"${!ok||it.c?' disabled':''}>${it.c?'התקבל':`${FE}${d.r}`}</button>${it.c?'':`<span class="pbar"><i style="width:${Math.min(1,it.p/d.n)*100}%"></i></span>`}</div>`}).join('')+
-     `<div class="q"><svg viewBox="0 0 24 24"><use href="#ic-gift"/></svg><div>בונוס על שלוש המשימות</div><button class="ab${allDone&&!q.b?' ready':''}" id="rbonus" aria-label="חבילה נדירה וסימון ×"${!allDone||q.b?' disabled':''}>${q.b?'התקבל':PK+XH}</button></div></div>`+
+     `<div class="q"><svg viewBox="0 0 24 24"><use href="#ic-gift"/></svg><div>בונוס על שלוש המשימות</div><button class="ab${allDone&&!q.b?' ready':''}" id="rbonus" aria-label="${ECON.questFe} נוצות וסימון ×"${!allDone||q.b?' disabled':''}>${q.b?'התקבל':`${FE}${ECON.questFe}`+XH}</button></div></div>`+
    `<div class="sec"><h3>בדרך אליך</h3><div class="way">${meter(PK,'חבילה',S.pp||0,ECON.packGoal)}${meter(CH,'תיבה',into,ECON.chestEvery)}</div></div>`+
    `<div class="sec"><h3>חנות</h3>`+shop.map(s=>`<div class="sitem"><svg class="ico" viewBox="0 0 24 24"><use href="#${s.ico}"/></svg><span>${s.t}<small>${s.d}</small></span><button class="ab${S.fe>=s.p?' ready':''}" data-buy="${s.id}" data-p="${s.p}"${S.fe<s.p?' disabled':''}>${FE}${s.p}</button></div>`).join('')+`</div>`;
   $('rlog')?.addEventListener('click',()=>{closeView('rewv');showLogin()});
   $('rw').querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const it=q.list[+b.dataset.q],d=QUESTS.find(x=>x.id===it.id);if(it.c||it.p<d.n)return;it.c=true;S.fe+=d.r;sfx.coin();const [x,y]=at(b);FX.burst(x,y,24,['#ffd489','#fff3d2'],{kind:'spark',v:5});save();walletUI();renderRew()});
-  $('rbonus').onclick=()=>{if(q.b||!q.list.every(it=>it.c))return;q.b=true;S.inv.xh+=1;const c=draw('r');save();walletUI();renderRew();sfx.coin();setTimeout(()=>showCard(c),300)};
+  $('rbonus').onclick=()=>{if(q.b||!q.list.every(it=>it.c))return;q.b=true;S.inv.xh+=1;S.fe+=ECON.questFe;save();walletUI();renderRew();sfx.coin();toast(`קיבלת ${ECON.questFe} נוצות וסימון ×`)};
   $('rw').querySelectorAll('[data-buy]').forEach(b=>b.onclick=()=>{const p=+b.dataset.p;if(S.fe<p)return;S.fe-=p;const id=b.dataset.buy;
     if(id==='hint'){S.inv.hint++;toast('קנית רמז מציאת ינשוף')}else if(id==='xh'){S.inv.xh+=1;toast('קנית רמז סימון ×')}else if(id==='freeze'){S.inv.freeze++;toast('קנית שומר רצף')}else{const c=draw(id==='rare'?'r':'c');setTimeout(()=>showCard(c),200)}
     sfx.coin();save();walletUI();renderRew()});
@@ -1999,7 +2034,7 @@ $('reset').onclick=e=>{const b=e.currentTarget;if(!b.classList.contains('arm')){
   const keep={auto:S.auto,snd:S.snd,vib:S.vib,rules:S.rules,first:S.first};
   S=Object.assign(fresh(),keep);checkLogin();setSkin(1);closeOv('set');showHome();toast('ההתקדמות אופסה')};
 function fresh(){return{v:VER,mode:'car',car:{lvl:1,max:1},rnd:{n:6,d:0,seed:1},best:{},stars:{},times:{},score:0,auto:true,snd:true,vib:true,rules:true,first:'x',
-  cur:{},daily:{done:{}},coll:{1:1},skin:1,dry:0,fe:50,inv:{hint:ECON.hintStart,xh:ECON.xhStart,freeze:0},login:{last:null,streak:0,total:0,claimed:null},q:null,solved:0}}
+  cur:{},daily:{done:{}},coll:{1:1},skin:1,dry:0,fe:ECON.feStart,inv:{hint:ECON.hintStart,xh:ECON.xhStart,freeze:0},login:{last:null,streak:0,total:0,claimed:null},q:null,solved:0}}
 
 /* install (PWA) */
 let deferred=null;
@@ -2082,6 +2117,6 @@ function start(d){
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }
 </script>
-<div id="devtag" dir="ltr">DEV 2.3.0 · 36</div>
+<div id="devtag" dir="ltr">DEV 2.4.0 · 41</div>
 </body>
 </html>
