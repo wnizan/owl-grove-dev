@@ -37,7 +37,8 @@ jobs:
         with: { name: android, path: results }
   iphone:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[simulators]')
-    runs-on: macos-15
+    # either kind of Mac can have none free: GitHub then cancels the job after 15 minutes. [simulators] [intel] asks for the other kind
+    runs-on: ${{ contains(github.event.head_commit.message, '[intel]') && 'macos-15-intel' || 'macos-15' }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -64,7 +65,7 @@ jobs:
         if: always()
         with: { name: ios, path: results }
   save-android:
-    if: always() && needs.android.result != 'skipped' && github.ref != 'refs/heads/main'
+    if: always() && (needs.android.result == 'success' || needs.android.result == 'failure') && github.ref != 'refs/heads/main'
     needs: android
     runs-on: ubuntu-latest
     permissions:
@@ -79,7 +80,7 @@ jobs:
           git add simulator-results && git commit -m "Simulator results: android [skip ci]"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort || true; sleep 5; done; exit 1 # the newest pictures win
   save-iphone:
-    if: always() && needs.iphone.result != 'skipped' && github.ref != 'refs/heads/main'
+    if: always() && (needs.iphone.result == 'success' || needs.iphone.result == 'failure') && github.ref != 'refs/heads/main'
     needs: iphone
     runs-on: ubuntu-latest
     permissions:
