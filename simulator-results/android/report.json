@@ -11,7 +11,7 @@
     "font": "Fredoka,Fredoka",
     "size": [
      412,
-     738,
+     783,
      2.625
     ],
     "wide": true,
@@ -53,15 +53,15 @@
     "view": "game",
     "n": 25,
     "fits": true,
-    "bottom": 582.2559661865234
+    "bottom": 601.0357208251953
    }
   },
   {
    "name": "the owl above the board leaves the rules readable",
    "ok": true,
    "info": {
-    "shown": false,
-    "covers": 154.3452377319336,
+    "shown": true,
+    "covers": -5.339286804199219,
     "cut": 0
    }
   },
@@ -102,7 +102,7 @@
    "info": {
     "win": true,
     "stars": 3,
-    "score": "245",
+    "score": "233",
     "go": true,
     "all": true
    }
@@ -113,7 +113,7 @@
    "info": {
     "win": true,
     "stars": 3,
-    "score": "245",
+    "score": "233",
     "go": true,
     "all": true
    }
