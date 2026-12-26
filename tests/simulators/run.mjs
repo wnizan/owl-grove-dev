@@ -122,7 +122,7 @@ try {
   // gets only the first touch of doubleTap(), a web view gets both. Two separate touches arrive in Safari, if the machine is quick enough.)
   let twice = true;
   if (platform === 'ios') {
-    twice = null; await d.js(`setTimeout(()=>location.href='/plain.html',200)`); await sleep(5000);
+    twice = null; await d.js(`setTimeout(()=>location.href='/plain.html',200)`); for (let i = 0; i < 20; i++) { await sleep(3000); if (await d.js('return !!window.__p')) break; }
     for (const how of ['double', 'separate']) { const apart = []; for (let i = 0; i < 4; i++) { await d.js('__p.length=0'); await d.touch(185, 245, 2, how); await sleep(1500); apart.push(await d.js('return __p.length>1?Math.round(__p[1]-__p[0]):null')); }
       console.log('two touches on an empty page,', how + ':', apart.map(x => x === null ? 'one arrived' : x + ' ms apart').join(', ')); if (!twice && apart.every(x => x !== null && x < 330)) twice = how; }
     await d.touch(185, 245); await sleep(1000); await d.js(`setTimeout(()=>location.href='/',200)`); await sleep(7000); report.doubleTap = twice; }
