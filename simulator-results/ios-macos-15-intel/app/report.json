@@ -1,0 +1,213 @@
+{
+ "platform": "ios",
+ "url": "the files of this checkout",
+ "checks": [
+  {
+   "name": "the game opens on the home screen",
+   "ok": true,
+   "info": {
+    "ver": "2.4.7",
+    "view": "home",
+    "font": "Fredoka,Fredoka",
+    "size": [
+     375,
+     667,
+     2
+    ],
+    "wide": true,
+    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148"
+   }
+  },
+  {
+   "name": "the font loads",
+   "ok": true
+  },
+  {
+   "name": "no sideways scroll",
+   "ok": true
+  },
+  {
+   "name": "the daily gift is taken by touch",
+   "ok": true
+  },
+  {
+   "name": "a long press selects no words",
+   "ok": true
+  },
+  {
+   "name": "the tutorial opens",
+   "ok": true
+  },
+  {
+   "name": "the tutorial buttons are in sight",
+   "ok": true
+  },
+  {
+   "name": "a double tap seats the owl in the tutorial",
+   "ok": true
+  },
+  {
+   "name": "a double tap in the tutorial does not enlarge the page",
+   "ok": true
+  },
+  {
+   "name": "level 1 opens and the board fits the screen",
+   "ok": true,
+   "info": {
+    "view": "game",
+    "n": 25,
+    "fits": true,
+    "bottom": 540.390625
+   }
+  },
+  {
+   "name": "the owl above the board leaves the rules readable",
+   "ok": true,
+   "info": {
+    "shown": false,
+    "covers": 157,
+    "cut": 0
+   }
+  },
+  {
+   "name": "one tap marks ×",
+   "ok": true
+  },
+  {
+   "name": "another tap erases it",
+   "ok": true
+  },
+  {
+   "name": "the \"mark ×\" card opens",
+   "ok": true
+  },
+  {
+   "name": "a double tap places an owl",
+   "ok": true
+  },
+  {
+   "name": "every double tap was understood the first time",
+   "ok": true,
+   "info": {
+    "lost": []
+   }
+  },
+  {
+   "name": "no accidental page zoom",
+   "ok": true
+  },
+  {
+   "name": "the level is solved by touch and the win screen fits",
+   "ok": false,
+   "info": {
+    "win": true,
+    "stars": 3,
+    "score": "225",
+    "go": false
+   }
+  },
+  {
+   "name": "leaving the win screen goes home, to level 2",
+   "ok": true
+  },
+  {
+   "name": "the map opens",
+   "ok": true
+  },
+  {
+   "name": "the collection opens",
+   "ok": true
+  },
+  {
+   "name": "and closes back to the home screen",
+   "ok": true
+  },
+  {
+   "name": "no errors in the page",
+   "ok": true
+  }
+ ],
+ "offset": [
+  0,
+  0
+ ],
+ "doubleTap": "double",
+ "device": "iPhone SE (3rd generation), iOS-26-2",
+ "note": "this browser session has no offline storage",
+ "events": [
+  "pointerdown 18574 lgget",
+  "pointerup 18641 lgget",
+  "click 18704 lgget",
+  "pointerdown 33163 SPAN",
+  "pointerup 34663 SPAN",
+  "click 34714 SPAN",
+  "pointerdown 37478 hc-s",
+  "pointerup 37545 hc-s",
+  "click 37563 h-car",
+  "pointerdown 42028 12",
+  "pointerup 42095 12",
+  "click 42123 12",
+  "pointerdown 42095 12",
+  "pointerup 42145 12",
+  "click 42169 12",
+  "pointerdown 44988 13",
+  "pointerup 45054 13",
+  "click 45083 13",
+  "pointerdown 45054 13",
+  "pointerup 45105 13",
+  "click 45129 13",
+  "pointerdown 48290 14",
+  "pointerup 48356 14",
+  "click 48380 14",
+  "pointerdown 48356 14",
+  "pointerup 48406 14",
+  "pointerdown 52870 tut-skip",
+  "pointerup 52936 tut-skip",
+  "click 52966 tut-skip",
+  "pointerdown 58986 0",
+  "pointerup 59053 0",
+  "pointerdown 61874 0",
+  "pointerup 61941 0",
+  "pointerdown 64770 use",
+  "pointerup 64837 use",
+  "click 64859 use",
+  "pointerdown 75207 hxno",
+  "pointerup 75274 hxno",
+  "click 75284 hxno",
+  "pointerdown 78262 2",
+  "pointerup 78328 2",
+  "pointerdown 78328 2",
+  "pointerup 78378 2",
+  "pointerdown 82007 9",
+  "pointerup 82073 9",
+  "pointerdown 82073 9",
+  "pointerup 82123 9",
+  "pointerdown 85319 10",
+  "pointerup 85386 10",
+  "pointerdown 85386 10",
+  "pointerup 85436 10",
+  "pointerdown 88221 18",
+  "pointerup 88287 18",
+  "pointerdown 88287 18",
+  "pointerup 88338 18",
+  "pointerdown 91359 21",
+  "pointerup 91426 21",
+  "pointerdown 91426 21",
+  "pointerup 91475 21",
+  "pointerdown 114634 DETAILS",
+  "pointerup 114700 DETAILS",
+  "click 114715 whome",
+  "pointerdown 117554 use",
+  "pointerup 117621 use",
+  "click 117646 use",
+  "pointerdown 122951 svg",
+  "pointerup 123018 svg",
+  "click 123048 svg",
+  "pointerdown 126625 use",
+  "pointerup 126691 use",
+  "click 126712 use",
+  "pointerdown 131663 svg",
+  "pointerup 131730 svg",
+  "click 131741 svg"
+ ]
+}
