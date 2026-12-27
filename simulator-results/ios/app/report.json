@@ -1,0 +1,11 @@
+{
+ "platform": "ios",
+ "url": "the files of this checkout",
+ "checks": [
+  {
+   "name": "the run finished",
+   "ok": false,
+   "info": "Error: the finger did not start\n    at Timeout.<anonymous> (file:///Users/runner/work/owl-grove-dev/owl-grove-dev/tests/simulators/run.mjs:94:175)\n    at listOnTimeout (node:internal/timers:685:17)\n    at process.processTimers (node:internal/timers:618:7)"
+  }
+ ]
+}
