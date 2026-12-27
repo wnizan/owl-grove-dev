@@ -39,7 +39,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || (contains(github.event.head_commit.message, '[simulators]') && !contains(github.event.head_commit.message, '[android]'))
     # either kind of Mac can have none free: GitHub then cancels the job after 15 minutes. [simulators] [intel] asks for the other kind
     runs-on: ${{ contains(github.event.head_commit.message, '[intel]') && 'macos-15-intel' || 'macos-15' }}
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
