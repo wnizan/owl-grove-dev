@@ -189,7 +189,9 @@ try {
     // take it along), and then the last minute is lost whatever the game does. So: let the save reach the disk first.
     if (platform === 'android') await sleep(Math.max(0, 70000 - (Date.now() - won)));
     await d.offline(true); await d.reload();
-    const o = await js(`return{online:navigator.onLine,view:document.body.dataset.v,level:$('hc-t')?.textContent,gift:$('login').hidden}`); d.shot('10-offline'); check('works without internet, progress kept', o.view === 'home' && o.gift && (!won || /2/.test(o.level)), o); if (platform === 'android') await d.offline(false);
+    const o = await js(`return{online:navigator.onLine,view:document.body.dataset.v,level:$('hc-t')?.textContent,gift:$('login').hidden}`); d.shot('10-offline'); report.owl = []; const owl = () => js(`const r=[];for(const h of new Set([...document.querySelectorAll('image')].map(i=>i.getAttribute('href')).filter(Boolean))){const i=new Image();i.src=h;try{await Promise.race([i.decode(),new Promise((_,n)=>setTimeout(n,4000,'slow'))])}catch(e){r.push(h+' '+e)}}return{at:Math.round(performance.now()),sw:!!navigator.serviceWorker.controller,bad:r}`);
+    if (platform === 'android') for (let i = 0; i < 4; i++) { if (i) await d.reload(); d.shot('11-owl-' + i + 'a'); const o1 = await owl(); await sleep(5000); d.shot('11-owl-' + i + 'b'); report.owl.push(o1); console.log('owl', JSON.stringify(o1)); }
+    check('works without internet, progress kept', o.view === 'home' && o.gift && (!won || /2/.test(o.level)), o); if (platform === 'android') await d.offline(false);
   }
   if (platform === 'ios') { const e = await js('return window.__err'); if (e.length) report.errors = e; }
   check('no errors in the page', !report.errors, report.errors);
