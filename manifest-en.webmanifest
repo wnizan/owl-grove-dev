@@ -1,0 +1,30 @@
+{
+  "name": "The Owl DEV",
+  "short_name": "The Owl DEV",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f2e8",
+  "theme_color": "#f8f2e8",
+  "icons": [
+    {
+      "src": "icons/icon-192-3956e230.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512-92ba3bd3.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512-f3900e9c.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
